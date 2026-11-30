@@ -40,11 +40,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   ](https://www.rijksmuseum.nl/nl)  
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
+  [Bezoek](https://www.rijksmuseum.nl/nl/bezoek)
   <img src="readme-images/rijksmuseum1.png" width="375px" alt="omschrijving van de pagina">
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
+  [Collectie](https://www.rijksmuseum.nl/nl/collectie)
   <img src="readme-images/rijksmuseum2.png" width="375px" alt="omschrijving van de pagina">
  
 </details>
